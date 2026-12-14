@@ -15,7 +15,7 @@ public static class Program
         var currentDirectory = Path.GetFullPath(args[0]);
         if(!Directory.Exists(currentDirectory)) return;
 
-        var mode = args[1].ToLower();
+        var mode = args[1].ToLowerInvariant();
 
         switch (mode)
         {
@@ -28,7 +28,6 @@ public static class Program
                 Console.WriteLine("Manage Files");
                 Console.WriteLine();
                 Console.WriteLine("option:");
-                Console.WriteLine("    - current: Show this shells' current directory");
                 Console.WriteLine("    - tree: Show folder & file tree that starts from current directory");
                 Console.WriteLine("    - list: Do file action like GUI");
                 Console.WriteLine("    - create: Create new file or directory");
