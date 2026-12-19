@@ -1,4 +1,4 @@
-# Minty Shell
+# CrosShell
 
 **A unified shell environment designed to bring commands and development tools together.**
 
@@ -10,7 +10,7 @@
 
 ## Introduction
 
-Minty Shell is a shell project that aims to integrate various working environments and functionalities into a unified command-line interface.
+CrosShell is a shell project that aims to integrate various working environments and functionalities into a unified command-line interface.
 
 Initially developed for Windows, the project aims to support multiple operating systems while maintaining consistent commands and user experiences.
 
@@ -18,11 +18,11 @@ Initially developed for Windows, the project aims to support multiple operating 
 
 Working environments and tools are often scattered across different applications and interfaces.
 
-Minty Shell was started with the goal of bringing these separate environments and functionalities together, making them easier and more convenient to use through a unified interface.
+CrosShell was started with the goal of bringing these separate environments and functionalities together, making them easier and more convenient to use through a unified interface.
 
 ## Architecture
 
-Minty Shell consists of a main application and several independent modules.
+CrosShell consists of a main application and several independent modules.
 
 - **MShell** — The main application responsible for receiving and processing user commands.
 - **Modules** — Independent programs launched by MShell to provide specific functionalities.
@@ -37,7 +37,7 @@ Each module runs as a separate process. MShell manages their execution and redir
 
 ## Development Status
 
-Minty Shell is currently in its early development stage.
+CrosShell is currently in its early development stage.
 
 Its architecture and functionality are still evolving, and new features will be introduced as development progresses.
 
@@ -55,7 +55,7 @@ Its architecture and functionality are still evolving, and new features will be 
 
 ## 프로젝트 소개
 
-Minty Shell은 다양한 작업 환경과 기능을 하나의 명령어 인터페이스로 통합하는 것을 목표로 하는 Shell 프로젝트입니다.
+CrosShell은 다양한 작업 환경과 기능을 하나의 명령어 인터페이스로 통합하는 것을 목표로 하는 Shell 프로젝트입니다.
 
 Windows 환경에서 개발을 시작했으며, 향후 여러 운영체제에서도 일관된 명령어와 사용자 경험을 제공하는 것을 목표로 합니다.
 
@@ -63,11 +63,11 @@ Windows 환경에서 개발을 시작했으며, 향후 여러 운영체제에서
 
 작업 환경과 도구들은 여러 프로그램과 인터페이스에 분산되어 있는 경우가 많습니다.
 
-Minty Shell은 이러한 환경과 기능을 하나로 모아 더욱 편리하게 사용할 수 있도록 만들고자 시작한 프로젝트입니다.
+CrosShell은 이러한 환경과 기능을 하나로 모아 더욱 편리하게 사용할 수 있도록 만들고자 시작한 프로젝트입니다.
 
 ## 아키텍처
 
-Minty Shell은 메인 프로그램과 여러 독립적인 모듈로 구성됩니다.
+CrosShell은 메인 프로그램과 여러 독립적인 모듈로 구성됩니다.
 
 - **MShell** — 사용자의 명령어를 입력받고 처리하는 메인 프로그램입니다.
 - **Modules** — 특정 기능을 제공하며 MShell에 의해 실행되는 독립 프로그램입니다.
@@ -82,7 +82,7 @@ Minty Shell은 메인 프로그램과 여러 독립적인 모듈로 구성됩니
 
 ## 개발 현황
 
-Minty Shell은 현재 초기 개발 단계에 있습니다.
+CrosShell은 현재 초기 개발 단계에 있습니다.
 
 프로젝트의 구조와 기능은 계속 발전하고 있으며, 개발이 진행됨에 따라 새로운 기능이 추가될 예정입니다.
 
@@ -100,7 +100,7 @@ Minty Shell은 현재 초기 개발 단계에 있습니다.
 
 ## プロジェクト紹介
 
-Minty Shellは、さまざまな作業環境や機能を一つのコマンドラインインターフェースに統合することを目指すShellプロジェクトです。
+CrosShellは、さまざまな作業環境や機能を一つのコマンドラインインターフェースに統合することを目指すShellプロジェクトです。
 
 Windows環境で開発を開始し、将来的には複数のOSで一貫したコマンドとユーザー体験を提供することを目指しています。
 
@@ -108,11 +108,11 @@ Windows環境で開発を開始し、将来的には複数のOSで一貫した�
 
 作業環境やツールは、複数のアプリケーションやインターフェースに分散していることがあります。
 
-Minty Shellは、それらの環境や機能を一つにまとめ、より便利に利用できるようにすることを目的として開発を開始しました。
+CrosShellは、それらの環境や機能を一つにまとめ、より便利に利用できるようにすることを目的として開発を開始しました。
 
 ## アーキテクチャ
 
-Minty Shellは、メインプログラムと複数の独立したモジュールで構成されています。
+CrosShellは、メインプログラムと複数の独立したモジュールで構成されています。
 
 - **MShell** — ユーザーのコマンドを受け取り、処理するメインプログラムです。
 - **Modules** — 特定の機能を提供し、MShellによって実行される独立したプログラムです。
@@ -127,7 +127,7 @@ Minty Shellは、メインプログラムと複数の独立したモジュール
 
 ## 開発状況
 
-Minty Shellは現在、初期開発段階にあります。
+CrosShellは現在、初期開発段階にあります。
 
 プロジェクトの構造や機能は現在も発展しており、開発の進行に合わせて新しい機能を追加していく予定です。
 
@@ -145,7 +145,7 @@ Minty Shellは現在、初期開発段階にあります。
 
 ## 项目介绍
 
-Minty Shell 是一个旨在将各种工作环境和功能整合到统一命令行界面中的 Shell 项目。
+CrosShell 是一个旨在将各种工作环境和功能整合到统一命令行界面中的 Shell 项目。
 
 项目最初在 Windows 环境下开发，未来计划支持多个操作系统，并在不同平台上提供一致的命令和用户体验。
 
@@ -153,11 +153,11 @@ Minty Shell 是一个旨在将各种工作环境和功能整合到统一命令�
 
 工作环境和工具通常分散在不同的应用程序和界面中。
 
-Minty Shell 旨在将这些分散的环境和功能整合起来，让用户能够通过统一的界面更加方便地使用它们。
+CrosShell 旨在将这些分散的环境和功能整合起来，让用户能够通过统一的界面更加方便地使用它们。
 
 ## 架构
 
-Minty Shell 由一个主程序和多个独立模块组成。
+CrosShell 由一个主程序和多个独立模块组成。
 
 - **MShell** — 负责接收和处理用户命令的主程序。
 - **Modules** — 由 MShell 启动、用于提供特定功能的独立程序。
@@ -172,7 +172,7 @@ Minty Shell 由一个主程序和多个独立模块组成。
 
 ## 开发状态
 
-Minty Shell 目前处于早期开发阶段。
+CrosShell 目前处于早期开发阶段。
 
 项目的架构和功能仍在不断完善中，随着开发的推进，未来将逐步加入更多功能。
 
