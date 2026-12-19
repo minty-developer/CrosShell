@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="src/Dev/Dev.csproj" />
-  <Project Path="src/File/File.csproj" />
-  <Project Path="src/MShell/MShell.csproj" />
-  <Project Path="src/Process/Process.csproj" />
-</Solution>
