@@ -5,7 +5,7 @@ namespace CrosShell.State;
 public static class Current
 {
     // ========== Application Mata Datas ==========
-    public static string APP_VERSION { get; } = "v1.0.0";
+    public static string APP_VERSION { get; } = "v1.2.0";
     public static string APP_RESOURCE_FOLDER { get; }
         = Path.Join(
             Environment.GetFolderPath(
