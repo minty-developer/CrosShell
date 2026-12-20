@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/CrosShell.Dev/CrosShell.Dev.csproj" />
+  <Project Path="src/CrosShell.File/CrosShell.File.csproj" />
+  <Project Path="src/CrosShell.Process/CrosShellProcess.csproj" />
+  <Project Path="src/CrosShell/CrosShell.csproj" />
+</Solution>

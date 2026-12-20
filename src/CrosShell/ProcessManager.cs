@@ -6,7 +6,7 @@ namespace Minty.Shell.ProcessManager;
 
 public static class PM
 {
-    public static async Task<int> ExecuteProcessAsync(string fileName, IEnumerable<string> arguments)
+    public static async Task<int> ExecuteProcessAsync(string fileName, IEnumerable<string> arguments, CancellationToken ctx)
     {
         using Process process = new();
 
@@ -32,13 +32,17 @@ public static class PM
         {
             process.Start();
 
-            Task outputTask = RedirectOutputAsync(reader: process.StandardOutput, writer: Console.Out);
+            Task outputTask = RedirectOutputAsync(reader: process.StandardOutput, writer: Console.Out, ctx);
 
-            Task errorTask = RedirectOutputAsync(reader: process.StandardError, writer: Console.Error);
+            Task errorTask = RedirectOutputAsync(reader: process.StandardError, writer: Console.Error, ctx);
 
             await Task.WhenAll(outputTask, errorTask, process.WaitForExitAsync());
 
             return process.ExitCode;
+        }
+        catch (OperationCanceledException)
+        {
+            return -1;
         }
         catch (System.ComponentModel.Win32Exception ex)
         {
@@ -59,11 +63,17 @@ public static class PM
         }
     }
 
-    public static async Task RedirectOutputAsync(StreamReader reader, TextWriter writer)
+    public static async Task RedirectOutputAsync(StreamReader reader, TextWriter writer, CancellationToken ctx)
     {
-        while (await reader.ReadLineAsync() is { } line)
+        try
         {
-            await writer.WriteLineAsync(value: line);
+            while (await reader.ReadLineAsync(ctx) is { } line)
+            {
+                await writer.WriteLineAsync(value: line);
+            }
+        } catch (OperationCanceledException)
+        {
+            return;
         }
     }
 }
