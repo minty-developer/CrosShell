@@ -1,5 +1,5 @@
 <Project>
     <PropertyGroup>
-        <OutputPath>$(LOCALAPPDATA)\MintyShell\</OutputPath>
+        <OutputPath>$(LOCALAPPDATA)\CrosShell\</OutputPath>
     </PropertyGroup>
 </Project>
